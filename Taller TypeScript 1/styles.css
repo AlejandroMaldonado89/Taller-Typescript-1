@@ -1,0 +1,50 @@
+/* --- Barra superior --- */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #1e90ff; /* azul */
+  color: white;
+  padding: 10px 20px;
+  font-size: 20px;
+  z-index: 1000; /* para que quede encima */
+}
+
+/* --- Espacio para que la tabla no quede debajo de la barra --- */
+main {
+  margin-top: 80px;
+  padding: 20px;
+}
+
+/* --- Tabla --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f9f9f9;   /* gris suave */
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Encabezado */
+thead {
+  background-color: #f2f2f2;
+}
+
+/* Celdas */
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Nombre de la serie en azul */
+td.series-name {
+  color: #007BFF; /* Azul brillante */
+  font-weight: bold;
+}
+
+/* --- Pequeño efecto al pasar el mouse --- */
+tbody tr:hover {
+  background-color: #f1f1f1;
+}
